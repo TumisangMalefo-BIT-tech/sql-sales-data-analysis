@@ -1,0 +1,11 @@
+order_id,product_name,category,quantity,price,customer_id,order_date
+1,Laptop,Electronics,1,15000,C001,2023-01-15
+2,Mouse,Electronics,2,200,C002,2023-01-20
+3,Keyboard,Electronics,1,500,C003,2023-02-05
+4,Desk Chair,Furniture,1,2500,C001,2023-02-10
+5,Notebook,Stationery,5,50,C004,2023-03-01
+6,Pen,Stationery,10,10,C002,2023-03-05
+7,Monitor,Electronics,1,3000,C005,2023-03-15
+8,Desk,Furniture,1,4000,C003,2023-04-01
+9,Headphones,Electronics,2,800,C001,2023-04-10
+10,Backpack,Accessories,1,1200,C006,2023-04-15
